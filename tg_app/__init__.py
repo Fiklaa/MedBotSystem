@@ -1,0 +1,1 @@
+print("Hi, i am tg_app package")
